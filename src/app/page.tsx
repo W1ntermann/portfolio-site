@@ -216,25 +216,25 @@ export default function Home() {
             </div>
 
             {/* Mobile Menu Button */}
-            <div className="lg:hidden flex items-center gap-4">
+            <div className="lg:hidden flex items-center gap-3">
               {/* Mobile Language Switcher */}
-              <div className="flex items-center gap-1 border border-gray-200 rounded-lg p-1">
+              <div className="flex items-center gap-1 border border-gray-200 rounded-lg p-1 bg-white">
                 <button
                   onClick={() => setLanguage('en')}
-                  className={`px-2 py-1 rounded text-xs font-medium transition-colors ${
+                  className={`px-3 py-2 rounded text-xs font-medium transition-colors ${
                     language === 'en' 
                       ? 'bg-primary-600 text-white' 
-                      : 'text-gray-600'
+                      : 'text-gray-600 hover:bg-gray-100'
                   }`}
                 >
                   EN
                 </button>
                 <button
                   onClick={() => setLanguage('uk')}
-                  className={`px-2 py-1 rounded text-xs font-medium transition-colors ${
+                  className={`px-3 py-2 rounded text-xs font-medium transition-colors ${
                     language === 'uk' 
                       ? 'bg-primary-600 text-white' 
-                      : 'text-gray-600'
+                      : 'text-gray-600 hover:bg-gray-100'
                   }`}
                 >
                   UA
@@ -243,7 +243,11 @@ export default function Home() {
               
               <button
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="p-2 text-gray-600 hover:text-primary-600 transition-colors"
+                className={`p-3 rounded-lg transition-all duration-200 ${
+                  mobileMenuOpen 
+                    ? 'bg-primary-100 text-primary-600' 
+                    : 'bg-gray-100 text-gray-600 hover:bg-primary-100 hover:text-primary-600'
+                }`}
                 aria-label="Toggle mobile menu"
               >
                 {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -253,39 +257,39 @@ export default function Home() {
 
           {/* Mobile Navigation Menu */}
           {mobileMenuOpen && (
-            <div className="lg:hidden mt-4 py-4 border-t border-gray-200">
-              <div className="flex flex-col space-y-4">
+            <div className="lg:hidden mt-6 py-6 border-t border-gray-200 bg-gray-50 rounded-b-lg">
+              <div className="flex flex-col space-y-2">
                 <a 
                   href="#about" 
-                  className="text-gray-600 hover:text-primary-600 transition-colors py-2"
+                  className="text-gray-700 hover:text-primary-600 hover:bg-primary-50 transition-all duration-200 py-3 px-4 rounded-lg font-medium"
                   onClick={closeMobileMenu}
                 >
                   {t.nav.about}
                 </a>
                 <a 
                   href="#experience" 
-                  className="text-gray-600 hover:text-primary-600 transition-colors py-2"
+                  className="text-gray-700 hover:text-primary-600 hover:bg-primary-50 transition-all duration-200 py-3 px-4 rounded-lg font-medium"
                   onClick={closeMobileMenu}
                 >
                   {t.nav.experience}
                 </a>
                 <a 
                   href="#projects" 
-                  className="text-gray-600 hover:text-primary-600 transition-colors py-2"
+                  className="text-gray-700 hover:text-primary-600 hover:bg-primary-50 transition-all duration-200 py-3 px-4 rounded-lg font-medium"
                   onClick={closeMobileMenu}
                 >
                   {t.nav.projects}
                 </a>
                 <a 
                   href="#skills" 
-                  className="text-gray-600 hover:text-primary-600 transition-colors py-2"
+                  className="text-gray-700 hover:text-primary-600 hover:bg-primary-50 transition-all duration-200 py-3 px-4 rounded-lg font-medium"
                   onClick={closeMobileMenu}
                 >
                   {t.nav.skills}
                 </a>
                 <a 
                   href="#contact" 
-                  className="text-gray-600 hover:text-primary-600 transition-colors py-2"
+                  className="text-gray-700 hover:text-primary-600 hover:bg-primary-50 transition-all duration-200 py-3 px-4 rounded-lg font-medium"
                   onClick={closeMobileMenu}
                 >
                   {t.nav.contact}
