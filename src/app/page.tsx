@@ -175,9 +175,14 @@ export default function Home() {
     <main className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100">
       {/* Header */}
       <header className="bg-white shadow-sm sticky top-0 z-50">
-        <nav className="container-max py-4">
+        <nav className="container-max py-3 sm:py-4">
           <div className="flex justify-between items-center">
-            <h1 className="text-lg sm:text-xl font-bold text-primary-600">Bohdan Hembatiuk</h1>
+            <div className="flex flex-col sm:flex-row sm:items-center">
+              <h1 className="text-base sm:text-lg md:text-xl font-bold text-primary-600 leading-tight">
+                <span className="block sm:hidden">B. Hembatiuk</span>
+                <span className="hidden sm:block">Bohdan Hembatiuk</span>
+              </h1>
+            </div>
             
             {/* Desktop Navigation */}
             <div className="hidden lg:flex items-center gap-6">
