@@ -177,10 +177,9 @@ export default function Home() {
       <header className="bg-white shadow-sm sticky top-0 z-50">
         <nav className="container-max py-3 sm:py-4">
           <div className="flex justify-between items-center">
-            <div className="flex flex-col sm:flex-row sm:items-center">
-              <h1 className="text-base sm:text-lg md:text-xl font-bold text-primary-600 leading-tight">
-                <span className="block sm:hidden">B. Hembatiuk</span>
-                <span className="hidden sm:block">Bohdan Hembatiuk</span>
+            <div className="flex-shrink-0 pl-2 sm:pl-0">
+              <h1 className="text-sm sm:text-lg md:text-xl font-bold text-primary-600 whitespace-nowrap">
+                Bohdan Hembatiuk
               </h1>
             </div>
             
@@ -221,7 +220,7 @@ export default function Home() {
             </div>
 
             {/* Mobile Menu Button */}
-            <div className="lg:hidden flex items-center gap-3">
+            <div className="lg:hidden flex items-center gap-3 pr-2 sm:pr-0">
               {/* Mobile Language Switcher */}
               <div className="flex items-center gap-1 border border-gray-200 rounded-lg p-1 bg-white">
                 <button
